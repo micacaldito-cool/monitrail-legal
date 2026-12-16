@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitrail — Privacy Policy & Terms</title>
+  <style>
+    :root {
+      --bg: #F7F4EE;
+      --surface: #FFFFFF;
+      --text: #231B15;
+      --muted: #6E645B;
+      --brand: #F46A3B;
+      --border: rgba(35, 27, 21, 0.09);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 32px 18px 64px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand span { color: var(--brand); }
+    .pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(244, 106, 59, 0.12);
+      color: var(--brand);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(35, 27, 21, 0.04);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.5px; }
+    h2 { font-size: 18px; margin: 26px 0 8px; letter-spacing: -0.2px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 18px 0 6px;
+    }
+    .summary-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+    .summary-box b { display: block; font-size: 13.5px; margin-bottom: 4px; color: var(--text); }
+    .summary-box span { font-size: 12.5px; color: var(--muted); }
+    a { color: var(--brand); font-weight: 600; }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <svg width="34" height="28" viewBox="0 0 48 40" fill="none" aria-hidden="true">
+          <path d="M3 36V10H9.8V13.8C11.4 11 14.3 9.4 17.8 9.4C22.2 9.4 25.1 11.7 26.2 15.2L20.8 18.6C20.2 16.5 18.7 15.3 16.5 15.3C12.8 15.3 10.6 17.8 10.6 22.2V36H3Z" fill="#F46A3B"/>
+          <path d="M24.2 13.8C26.1 10.8 29.2 9.4 33.2 9.4C39.8 9.4 44.5 13.8 44.5 21.4V36H37.2V22.2C37.2 17.8 35.1 15.3 31.6 15.3C28.8 15.3 26.9 16.9 26.2 19.6L24.2 13.8Z" fill="#F46A3B"/>
+          <path d="M19.8 15.4L27.4 21.2V36.8L25.4 35.4L23.6 36.8L21.7 35.4L19.8 36.8V15.4Z" fill="#FAF6EE" stroke="#231B15" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M24.3 13.5L29.1 21.4L25.2 21.4L24.3 13.5Z" fill="#EFE6D7" stroke="#231B15" stroke-width="1.5" stroke-linejoin="round"/>
+          <text x="23.6" y="31.2" text-anchor="middle" fill="#231B15" font-size="10" font-weight="800">$</text>
+        </svg>
+        moni<span>trail</span>
+      </div>
+      <div class="pill">Privacy-First · On-Device</div>
+    </header>
+
+    <main class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 16, 2026 &nbsp;·&nbsp; Package: <code>com.monitrail.app</code></div>
+
+      <p>
+        <strong>Monitrail</strong> is built to be local-first and private by design. You can scan receipts,
+        track expenses, organize folders, and manage budgets without creating an account or uploading your
+        financial records to our servers.
+      </p>
+
+      <div class="summary-grid">
+        <div class="summary-box">
+          <b>100% On-Device OCR</b>
+          <span>Receipt photos & screenshots are read locally via Google ML Kit on your phone.</span>
+        </div>
+        <div class="summary-box">
+          <b>Zero Required Sign-In</b>
+          <span>All receipts & budgets are stored locally in your device's private SQLite vault.</span>
+        </div>
+        <div class="summary-box">
+          <b>No Ads or Data Selling</b>
+          <span>We never sell, rent, or share your financial data with advertisers or brokers.</span>
+        </div>
+      </div>
+
+      <h2>1. Data We Collect & How It Is Processed</h2>
+      <ul>
+        <li><strong>Camera & Photo Library / Shared Screenshots:</strong> Monitrail requests access to your camera and selected photos solely to scan paper receipts, bills, or e-wallet screenshots. Text extraction (OCR) runs <strong>entirely on your device</strong>. Compressed copies of scanned receipts are stored locally in Monitrail's private app storage.</li>
+        <li><strong>Expense & Folder Data:</strong> Merchants, amounts, taxes, categories, notes, budgets, and search <code>#tags</code> are stored locally on your device. We do not operate a central database containing your receipts.</li>
+        <li><strong>Optional Google Drive Cloud Backup (Pro):</strong> If you choose to sign in with Google to enable Pro Cloud Backup, Monitrail requests your basic profile (name, email) and Google Drive <code>drive.appdata</code> scope. Backups are saved exclusively inside your own hidden Google Drive App Data folder. Monitrail cannot see or access any other files in your Google Drive.</li>
+        <li><strong>Biometric Lock (Pro):</strong> Fingerprint and Face ID authentication is performed natively by Android or iOS. Monitrail never reads, transmits, or stores biometric templates.</li>
+        <li><strong>Subscriptions & Billing:</strong> Optional Monitrail Pro subscriptions (monthly or annual) are processed securely through Google Play Billing or Apple App Store (with RevenueCat entitlement verification). Monitrail never sees your full payment card details.</li>
+      </ul>
+
+      <h2>2. Data Retention & Deletion</h2>
+      <p>
+        Because your expense ledger lives on your device, you have full control over your data at all times:
+      </p>
+      <ul>
+        <li>Delete any individual receipt inside the app at any time.</li>
+        <li>Uninstall Monitrail (or clear app storage in device settings) to permanently remove all local receipts and compressed images.</li>
+        <li>Revoke Google Drive access anytime in your Google Account security settings or sign out inside Monitrail Settings.</li>
+      </ul>
+
+      <h2>3. Children's Privacy</h2>
+      <p>
+        Monitrail is not directed to children under 13, and we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>4. Terms of Use</h2>
+      <p>
+        Monitrail provides automated OCR and regional tax formatting (US, PH, JP) as a convenience tool for personal and business expense tracking. Always verify extracted totals, VAT/tax figures, and official receipt numbers before submitting formal tax filings. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current billing period in your Google Play or App Store account settings.
+      </p>
+
+      <h2>5. Contact Us</h2>
+      <p>
+        Questions, feedback, or data requests? Email us anytime at
+        <a href="mailto:micacaldito@gmail.com">micacaldito@gmail.com</a>.
+      </p>
+    </main>
+
+    <footer>
+      © 2026 Monitrail · All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
